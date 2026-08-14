@@ -1,0 +1,4 @@
+# The README carries an ASCII diagram whose alignment depends on exact
+# bytes. Pin to LF so a checkout on Windows can't rewrite line endings.
+*.md           text eol=lf
+.gitattributes text eol=lf
