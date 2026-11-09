@@ -1,6 +1,6 @@
 # Danila Popusoi
 
-**Applied AI engineer. I build web apps with LLMs inside them, in my own time. The code is public and several are running live.**
+**Final-year AI student who builds agents and pipelines. 3rd place at Accel AI Innovate 2026. Most of it is public, several things are running live.**
 
 [![Kaolin](https://img.shields.io/badge/kaolin-live-0b7285?style=flat-square)](https://kaolin18.vercel.app)
 [![kaolin-rag](https://img.shields.io/badge/kaolin--rag-live-0b7285?style=flat-square)](https://kaolin-rag.vercel.app)
@@ -15,7 +15,16 @@ survive: streaming, guardrails, rate limiting, cost control, what the thing says
 when it doesn't know, and keeping keys off the client. Everything below is live,
 not a notebook.
 
-Currently open to **applied AI / LLM engineering internships in the Netherlands**.
+Currently open to **AI internships and working student roles in the Netherlands**.
+
+## What I'm building now
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Fukidashi](https://github.com/Danila1801/fukidashi)** <br> [live](https://fukidashi.lovable.app) · 🥉 **3rd place, Accel AI Innovate 2026** | Translates a whole Japanese manga chapter into English and puts the text back into the speech bubbles. One model reads the page, a memory keeps character names the same from page to page. Built in one day with Ilya Gusev and Takako Kunugi; I did the frontend, the demo and the pitch | Nebius Token Factory, vision LLMs, React |
+| **[Shortsmith](https://github.com/Danila1801/shortsmith-showcase)** | My own AI video studio. It transcribes long footage, a model picks the moments, the frame follows the speaker's face into 9:16, captions appear with the words, and a separate evidence check rejects any script that invents a claim. Since November it also lip-syncs my own face for my own content | Python, faster-whisper on CUDA, Nebius (Qwen, Kimi), FFmpeg/libass, MuseTalk |
+| **[kaolin-rag](https://github.com/Danila1801/kaolin-rag)** <br> [live](https://kaolin-rag.vercel.app) | Retrieval-augmented QA over a real document set, with its own eval harness: **hit@5 100%, MRR 0.964** on an 18-question test set, and a measured refusal threshold so it says "I don't know" instead of guessing | TypeScript, NVIDIA NIM embeddings, pgvector, Neon Postgres |
+
 
 ## OblastZero
 
@@ -58,7 +67,7 @@ ready or not. [Source](https://github.com/Danila1801/OblastZero).
 143 C# scripts on URP. The interesting constraint is determinism: the run is
 seeded and replayable, so a seed is a bug report.
 
-## Featured projects
+## Web projects
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
